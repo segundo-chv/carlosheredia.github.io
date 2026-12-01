@@ -93,6 +93,10 @@
   .also { animation:pop .5s cubic-bezier(.2,1.6,.4,1) both; }
   @keyframes pop { from { transform:scale(.4); opacity:0; } to { transform:scale(1); opacity:1; } }
   .hint { min-height:20px; font-weight:300; font-size:13px; color:var(--dim); letter-spacing:.06em; }
+  .starring { margin:40px auto 0; }
+  .starring img { width:100%; height:auto; display:block; border-radius:16px; transform:rotate(-1.5deg); box-shadow:0 0 0 1px rgba(255,255,255,.1), 0 18px 40px rgba(0,0,0,.5); }
+  .starring figcaption { margin-top:16px; font-weight:300; letter-spacing:.3em; font-size:11px; color:var(--dim); text-transform:uppercase; }
+  .starring figcaption b { display:block; margin-top:6px; color:var(--ink); font-weight:500; letter-spacing:.18em; font-size:20px; }
   .fine { margin-top:36px; font-weight:300; letter-spacing:.22em; font-size:10px; color:var(--dim); text-transform:uppercase; line-height:2; }
   .done { position:fixed; inset:0; display:none; place-items:center; text-align:center; padding:24px; z-index:5;
     background:radial-gradient(800px 600px at 50% 45%, #3a2a0e, #07090a 75%); overflow:auto; }
@@ -104,7 +108,7 @@
   .done .knight { margin:22px auto 0; }
   canvas { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:6; }
   @media (prefers-reduced-motion: reduce) {
-    .line.on { animation:none; opacity:1; } .ember { display:none; } .card { transform:none !important; }
+    .line.on { animation:none; opacity:1; } .ember { display:none; } .card, .starring img { transform:none !important; }
     .no.float { animation:fade .4s ease reverse forwards; } .also, .done.on { animation:none; }
   }
 </style>
@@ -144,6 +148,11 @@
     <button class="btn ghost no" id="no">No</button>
   </div>
   <div class="hint" id="hint" aria-live="polite"></div>
+
+  <figure class="starring">
+    <img src="starring.jpg" alt="The two of us: one in a green cloak and armor, one as a penguin in swim goggles" width="1100" height="733" loading="lazy">
+    <figcaption>Starring<b>You + Carlos</b></figcaption>
+  </figure>
 
   <div class="fine">Offer includes popcorn. Mask optional.<br>A Carlos Heredia Viteri production</div>
 </main>
