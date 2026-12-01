@@ -2,7 +2,9 @@
 
 The repo has three files that matter:
 
-- `index.html` — the page. You rarely touch this.
+- `index.html` — the homepage (the Bee-Bot Chase game).
+- `writing/index.html` — the writing board. You rarely touch this.
+- `doomsday/index.html` — the Doomsday date invite page.
 - `posts.json` — the board contents. This is the one you edit.
 - `CNAME` — maps heredia-viteri.org to this repo. **Never delete it.**
 
@@ -48,7 +50,7 @@ otherwise still works.
 
 ## Other things you'll want to change
 
-**The Currently strip.** Search for `CURRENTLY` in `index.html`. Three plain
+**The Currently strip.** Search for `CURRENTLY` in `writing/index.html`. Three plain
 sentences. Update every couple of weeks.
 
 **Adding a drawing to a card.** Put the image in an `art/` folder, then add
@@ -61,7 +63,7 @@ sentences. Update every couple of weeks.
 Landscape images work best. Original artwork only — no recognisable
 characters from anime, manga, film, or games.
 
-**The Substack link.** Search `index.html` for `substack.com/@segundo4etapa`
+**The Substack link.** Search `writing/index.html` for `substack.com/@segundo4etapa`
 and swap it for the publication URL once that exists.
 
 ## Two gotchas
