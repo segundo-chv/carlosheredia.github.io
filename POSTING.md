@@ -4,7 +4,6 @@ The repo has three files that matter:
 
 - `index.html` — the homepage (the Bee-Bot Chase game).
 - `writing/index.html` — the writing board. You rarely touch this.
-- `doomsday/index.html` — the Doomsday date invite page.
 - `posts.json` — the board contents. This is the one you edit.
 - `CNAME` — maps heredia-viteri.org to this repo. **Never delete it.**
 
